@@ -18,6 +18,7 @@ Currently Learning
 - Cisco Introduction to Cybersecurity
 - Cisco Networking Basics
 - Cisco Network Devices and Initial Configuration
+- Jr Penetration Tester (Legacy)
 
 ## Skills
 

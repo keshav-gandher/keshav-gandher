@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Keshav Gandher 👋
 
-<!--
-**keshav-gandher/keshav-gandher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring SOC Analyst
 
-Here are some ideas to get you started:
+I am an aspiring SOC Analyst with a passion for Blue Team operations, network security, and incident response.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently Learning
+
+- 🛡️ TryHackMe SOC Level 1
+- 🌐 Network Traffic Analysis
+- 🔍 Threat Detection
+- 📊 Splunk
+- 🐧 Linux Security
+- 🪟 Windows Security
+
+## Certifications
+
+- Cisco Introduction to Cybersecurity
+- Cisco Networking Basics
+- Cisco Network Devices and Initial Configuration
+
+## Skills
+
+- Wireshark
+- TCP/IP
+- DNS
+- HTTP
+- Splunk
+- Linux
+- Windows
+- Git
+- GitHub
+
+## Current Projects
+
+- SOC Investigation Write-ups
+- Wireshark Traffic Analysis
+- Malware Traffic Analysis
+- Incident Response Labs
+
+## Portfolio
+
+➡️ SOC Analyst Portfolio Repository
+
+## Connect
+
+LinkedIn:www.linkedin.com/in/keshav-gandher
+TryHackMe:https://tryhackme.com/p/keshavgandher

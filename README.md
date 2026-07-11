@@ -39,10 +39,6 @@ Currently Learning
 - Malware Traffic Analysis
 - Incident Response Labs
 
-## Portfolio
-
-➡️ SOC Analyst Portfolio Repository
-
 ## Connect
 
 LinkedIn:www.linkedin.com/in/keshav-gandher
